@@ -49,3 +49,7 @@ Hibernate génère les tables grâce à hibernate.hbm2ddl.auto=update. Chaque ex
 - 12 tests JUnit réussis.
 - Compilation par ECJ avec cible Java 11 et exécution réelle avec Hibernate/H2. MySQL est configuré mais n'a pas été exécuté dans l'environnement de test.
 - Les tests Maven utilisent toujours H2 afin de préserver une base MySQL existante.
+<img width="313" height="98" alt="image" src="https://github.com/user-attachments/assets/f5f95c7b-7312-4768-a19f-a3dd208c2adb" />
+<img width="313" height="98" alt="image" src="https://github.com/user-attachments/assets/e9d4f67d-9e1e-4e47-8487-9569e0ef10d7" />
+
+
